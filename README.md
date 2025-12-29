@@ -226,7 +226,6 @@ credit-card-fraud-detection/
 ├── fraudTrain.csv
 ├── lgb_model.pkl
 ├── encoders.pkl
-├── IMPLEMENTATION_SUMMARY.md
 ├── LICENSE
 ├── README.md
 ├── requirements.txt
